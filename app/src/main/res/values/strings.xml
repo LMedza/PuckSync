@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">PuckSync</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Slate</string>
+    <string name="nav_team_schedule">My Team</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Header & Badges -->
+    <string name="spoiler_free_badge">Spoiler-Free</string>
+    <string name="uk_time_zone_label">UK Time (GMT/BST)</string>
+    <string name="refresh_content_desc">Refresh schedule</string>
+    <string name="clear_search_content_desc">Clear search</string>
+
+    <!-- Dashboard -->
+    <string name="tab_last_7_days">Last 7 Days</string>
+    <string name="tab_next_7_days">Next 14 Days</string>
+    <string name="filter_all_games">All Games</string>
+    <string name="filter_my_team_only">My Team Only</string>
+    <string name="filter_matinees">Matinees</string>
+    <string name="status_replay_ready">Replay Ready</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_upcoming">Upcoming</string>
+    <string name="badge_live_matinee">Live Matinee</string>
+    <string name="badge_playoffs">Playoffs</string>
+    <string name="badge_preseason">Preseason</string>
+    <string name="badge_my_team">My Team</string>
+
+    <!-- Excitement Tiers -->
+    <string name="excitement_must_watch">Must-Watch</string>
+    <string name="excitement_good_game">Good Game</string>
+    <string name="excitement_solid">Solid</string>
+    <string name="excitement_skippable">Skippable</string>
+    <string name="excitement_decisive">Decisive</string>
+    <string name="excitement_calculating">Rating…</string>
+    <string name="excitement_unavailable">No Rating</string>
+    <string name="worth_watching_label">Worth Watching</string>
+    <string name="excitement_breakdown_open_desc">View score breakdown</string>
+    <string name="excitement_breakdown_title">Worth Watching Breakdown</string>
+    <string name="excitement_breakdown_close_desc">Close breakdown</string>
+    <string name="excitement_breakdown_what_to_expect">What to Expect</string>
+    <string name="excitement_breakdown_section_factors">Score Breakdown</string>
+    <string name="excitement_factor_closeness">Closeness</string>
+    <string name="excitement_factor_drama">Drama &amp; Swings</string>
+    <string name="excitement_factor_pace">Pace &amp; Physicality</string>
+    <string name="excitement_factor_standout">Standout Performance</string>
+    <string name="excitement_factor_special_event">Special Event Boost</string>
+    <string name="excitement_formula_note">Base 1.0 + 90% of Closeness, Drama &amp; Pace (capped at 10.0). No final scores, winners, shutouts, or OT/SO tells are ever revealed.</string>
+    <string name="excitement_formula_note_event">Base 1.0 + 90% of Closeness, Drama &amp; Pace + 1.5 Event Boost (capped at 10.0). No final scores, winners, shutouts, or OT/SO tells are ever revealed.</string>
+    <string name="excitement_formula_note_standout">Base 1.0 + 90% of Closeness, Drama &amp; Pace + Standout Boost (capped at 10.0). No final scores, winners, shutouts, or OT/SO tells are ever revealed.</string>
+    <string name="excitement_formula_note_both">Base 1.0 + 90% of Closeness, Drama &amp; Pace + Standout &amp; Event Boosts (capped at 10.0). No final scores, winners, shutouts, or OT/SO tells are ever revealed.</string>
+
+    <!-- Actions -->
+    <string name="action_dazn_replay">DAZN Replay</string>
+    <string name="action_youtube_highlights">YouTube</string>
+    <string name="action_watch_live">Watch Live</string>
+    <string name="action_watch_next_day">Watch Next Day</string>
+    <string name="action_mark_watched">Mark as watched</string>
+    <string name="action_mark_unwatched">Mark as unwatched</string>
+    <string name="action_watched_label">Watched</string>
+    <string name="action_retry">Retry</string>
+
+    <!-- Team Schedule -->
+    <string name="filter_all_upcoming">All Upcoming</string>
+    <string name="filter_this_month">This Month</string>
+    <string name="filter_matinees_only">Matinees Only</string>
+    <string name="tag_home">HOME</string>
+    <string name="tag_away">AWAY</string>
+    <string name="team_schedule_subtitle">Remaining Regular Season &amp; Playoffs</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Tailor PuckSync for your UK viewing routine</string>
+    <string name="settings_favorite_team_title">Favorite NHL Team</string>
+    <string name="settings_favorite_team_desc">Pinned to the top of each day &amp; powers your My Team tab</string>
+    <string name="settings_search_teams_placeholder">Search 32 NHL teams…</string>
+    <string name="settings_watch_time_title">Default Next-Day Watch Time</string>
+    <string name="settings_watch_time_desc">Used when scheduling spoiler-free next-day calendar replays (Europe/London)</string>
+    <string name="settings_change_time">Change</string>
+    <string name="settings_excitement_title">Show Blind Excitement Scores</string>
+    <string name="settings_excitement_desc">Rate completed games 1.0–10.0 from pace &amp; drama without revealing scores</string>
+    <string name="settings_cache_title">Score &amp; Vault Cache</string>
+    <string name="settings_cache_desc">Completed excitement scores and opened Spoiler Vaults are saved locally for instant offline access</string>
+    <string name="settings_clear_cache_button">Clear Score &amp; Vault Cache</string>
+    <string name="settings_cache_cleared_msg">Score and Spoiler Vault cache cleared</string>
+    <string name="settings_spoiler_guard_title">Spoiler-Free Guarantee</string>
+    <string name="settings_spoiler_guard_desc">Scores, winners, OT/SO indicators, and live period clocks are stripped before data ever reaches your screen.</string>
+
+    <!-- Time Picker Dialog -->
+    <string name="dialog_pick_watch_time">Next-Day Watch Time (UK)</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_confirm">Save</string>
+
+    <!-- Empty & Error States -->
+    <string name="empty_last_7_days_title">No completed replays found</string>
+    <string name="empty_last_7_days_body">Try switching to All Games or pull down to refresh the latest NHL slate.</string>
+    <string name="empty_next_7_days_title">No upcoming games in the next 14 days</string>
+    <string name="empty_next_7_days_body">Check the My Team tab for upcoming fixtures later in the season.</string>
+    <string name="empty_next_14_days_matinees_title">No upcoming matinees found</string>
+    <string name="empty_next_14_days_matinees_body">Try switching to All Games or turning off the Matinees filter to see late-night games.</string>
+    <string name="empty_team_schedule_title">No upcoming fixtures match this filter</string>
+    <string name="empty_team_schedule_body">Switch to All Upcoming or pick another team in Settings.</string>
+    <string name="error_network_title">Couldn\'t reach the NHL schedule</string>
+    <string name="error_network_body">Check your internet connection and tap Retry to fetch the latest games.</string>
+    <string name="error_no_browser">No browser or app found to open this link.</string>
+    <string name="error_no_calendar">No calendar app found on this device.</string>
+
+    <!-- Spoiler Vault -->
+    <string name="vault_locked_footer">Spoiler Vault — Unlock after watching</string>
+    <string name="vault_open_button">Open Spoiler Vault</string>
+    <string name="vault_unlocked_snackbar">Spoiler Vault unlocked</string>
+    <string name="vault_snackbar_open">Open</string>
+    <string name="vault_sheet_title">Spoiler Vault</string>
+    <string name="vault_close_content_desc">Close Spoiler Vault</string>
+    <string name="vault_loading">Unlocking post-game breakdown…</string>
+    <string name="vault_error_title">Couldn\'t load Spoiler Vault</string>
+    <string name="vault_error_body">Unable to fetch the post-game breakdown from NHL.com. Tap Retry to try again.</string>
+    <string name="vault_section_snapshot">The Snapshot</string>
+    <string name="vault_section_three_stars">Three Stars</string>
+    <string name="vault_section_scoring">Scoring Summary</string>
+    <string name="vault_section_links">Post-Game Links</string>
+    <string name="vault_no_goals_period">No goals scored</string>
+    <string name="vault_no_scoring_summary">Scoring summary unavailable for this game.</string>
+    <string name="vault_link_pressers">Post-Game Pressers (YouTube)</string>
+    <string name="vault_link_reddit">Reddit Post-Game Thread</string>
+</resources>

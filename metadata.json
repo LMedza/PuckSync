@@ -1,0 +1,6 @@
+{
+  "name": "PuckSync",
+  "description": "Spoiler-free NHL companion for UK viewers with blind excitement scores, next-day DAZN/YouTube replay links, and Europe/London schedule alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
